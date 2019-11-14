@@ -11,15 +11,15 @@ Mark - Server and data to frontend
 
 ### Frontend
 
- > ReactJS
- > UIKit (undecided)
- > SASS & HTML
+ - ReactJS
+ - UIKit (undecided)
+ - SASS & HTML
 
 ### Server Side
 
- > NodeJS
- > ExpressJS
+ - NodeJS
+ - ExpressJS
 
 ### Database
 
- > ElephantSQL
+ - ElephantSQL
