@@ -2,10 +2,10 @@
 
 ## Roles
 
-Jake - Frontend
-Matt - Database and data to server
-Veer - Server and data to frontend
-Mark - Server and data to frontend
+ - Jake - Frontend
+ - Matt - Database and data to server
+ - Veer - Server and data to frontend
+ - Mark - Server and data to frontend
 
 ## Stack
 
